@@ -1,1 +1,0 @@
-/usr/local/bin/c++ CMakeFiles/lab5.dir/main.cpp.o -o lab5  liblab5_lib.a 

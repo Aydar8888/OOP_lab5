@@ -1,3 +1,0 @@
-/workspaces/oop_labs/lab5/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
-/workspaces/oop_labs/lab5/build/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
-/workspaces/oop_labs/lab5/build/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir

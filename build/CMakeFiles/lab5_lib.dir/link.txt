@@ -1,2 +1,0 @@
-/usr/bin/ar qc liblab5_lib.a CMakeFiles/lab5_lib.dir/src/custom_memory_resource.cpp.o
-/usr/bin/ranlib liblab5_lib.a
